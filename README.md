@@ -1,5 +1,7 @@
 # cf-dynamic-workers-poc
 
+> **Deprecated (2026-12-08).** Moved: this experiment now lives, with its history, in https://github.com/repalash/cf-experiments. This repository is archived.
+
 Teenybase running inside a Cloudflare Dynamic Worker, with a browser-based admin UI on the host worker. Sister POC to `../cf-ui-sample` — same framework, different deploy shape (git repo + wrangler, not dashboard drag-and-drop).
 
 ## What this POC proves
